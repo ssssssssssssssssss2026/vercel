@@ -1,0 +1,9 @@
+{
+  "name": "ajudeboltz-online",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "node-fetch": "^2.7.0"
+  }
+}

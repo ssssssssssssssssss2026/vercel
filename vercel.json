@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/gerar-pix.php", "destination": "/api/gerar-pix" },
+    { "source": "/api/status.php", "destination": "/api/status" },
+    { "source": "/api/webhook-pixup.php", "destination": "/api/webhook-pixup" },
+    { "source": "/api/login.php", "destination": "/api/login" },
+    { "source": "/api/logout.php", "destination": "/api/logout" },
+    { "source": "/api/check-session.php", "destination": "/api/check-session" },
+    { "source": "/api/stats.php", "destination": "/api/stats" },
+    { "source": "/api/toggle-pix.php", "destination": "/api/toggle-pix" },
+    { "source": "/api/transactions.php", "destination": "/api/transactions" }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, x-session-token" }
+      ]
+    }
+  ]
+}
